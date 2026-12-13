@@ -16,7 +16,7 @@
 
 ## Projetos/repos Destacados
 - 🚗 [AUTOGESTOR](https://dealership-manager-nu.vercel.app/): Aplicação web em React para gerenciamento de estoque automotivo e controle financeiro de revendas de veículos, com cadastro com fotos, busca por placa/modelo e persistência local. ([Repositório aqui](https://github.com/gustavocastilhos/dealership-manager))
-- 🔍 [BUSCA-PERFIL-GITHUB](https://buscaperfilgithub.vercel.app/): Aplicação web responsiva para pesquisar perfis de desenvolvedores e exibir dados em tempo real consumindo a API pública do GitHub, desenvolvida com HTML, CSS e JavaScript. ([Repositório aqui](https://github.com/gustavocastilhos/BuscaPerfilGitHub))
+- 🔍 [BUSCA-PERFIL-GITHUB](https://buscaperfilgitub.vercel.app): Aplicação web responsiva para pesquisar perfis de desenvolvedores e exibir dados em tempo real consumindo a API pública do GitHub, desenvolvida com HTML, CSS e JavaScript. ([Repositório aqui](https://github.com/gustavocastilhos/BuscaPerfilGitHub))
 -  📊 ANALISE-DE-PREÇOS: Projeto de coleta, tratamento e análise de dados voltado à extração de insights e organização de informações.([Repositório aqui](https://github.com/gustavocastilhos/analise-precos-python))
 
 
